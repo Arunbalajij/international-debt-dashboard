@@ -1,0 +1,575 @@
+Code,Indicator Name,Source,Topic,Periodicity,Aggregation method
+DT.GPA.DPPG,Average grace period on new external debt commitments (years),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.GPA.OFFT,"Average grace period on new external debt commitments, official (years)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.GPA.PRVT,"Average grace period on new external debt commitments, private (years)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.GRE.DPPG,Average grant element on new external debt commitments (%),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.GRE.OFFT,"Average grant element on new external debt commitments, official (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.GRE.PRVT,"Average grant element on new external debt commitments, private (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.INR.DPPG,Average interest on new external debt commitments (%),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.INR.OFFT,"Average interest on new external debt commitments, official (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.INR.PRVT,"Average interest on new external debt commitments, private (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.MAT.DPPG,Average maturity on new external debt commitments (years),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.MAT.OFFT,"Average maturity on new external debt commitments, official (years)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.MAT.PRVT,"Average maturity on new external debt commitments, private (years)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Terms,Annual,Weighted average
+DT.AMT.BLAT.CB.CD,"CB, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.CB.CD,"CB, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.CB.CD,"CB, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.CB.CD,"CB, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLAT.CB.CD,"CB, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLAT.CB.CD,"CB, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.CB.CD,"CB, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.CB.CD,"CB, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.CB.CD,"CB, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.CB.CD,"CB, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.CB.CD,"CB, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.CB.CD,"CB, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.CB.CD,"CB, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.CB.CD,"CB, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.CB.CD,"CB, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.CB.CD,"CB, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.CB.CD,"CB, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.CB.CD,"CB, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.CB.CD,"CB, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.CB.CD,"CB, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.CB.CD,"CB, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.CB.CD,"CB, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.CB.CD,"CB, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.CB.CD,"CB, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.CB.CD,"CB, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.CB.CD,"CB, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.CB.CD,"CB, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.CB.CD,"CB, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.CB.CD,"CB, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.CB.CD,"CB, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.CB.CD,"CB, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.CB.CD,"CB, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLAT.CB.CD,"CB, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLAT.CB.CD,"CB, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLAT.CB.CD,"CB, multilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLTC.CB.CD,"CB, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.CB.CD,"CB, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.CB.CD,"CB, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.CB.CD,"CB, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.CB.CD,"CB, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.CB.CD,"CB, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.CB.CD,"CB, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.CB.CD,"CB, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.CB.CD,"CB, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.CB.CD,"CB, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.CB.CD,"CB, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.CB.CD,"CB, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.CB.CD,"CB, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.CB.CD,"CB, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.CB.CD,"CB, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.CB.CD,"CB, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.CB.CD,"CB, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.CB.CD,"CB, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.CB.CD,"CB, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.CB.CD,"CB, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.CB.CD,"CB, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.CB.CD,"CB, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.CB.CD,"CB, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.CB.CD,"CB, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.CB.CD,"CB, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.CB.CD,"CB, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.CB.CD,"CB, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.CB.CD,"CB, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.COM.BLAT.CD,"Commitments, bilateral creditors (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.MIBR.CD,"Commitments, IBRD (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.MIDA.CD,"Commitments, IDA (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.MLAT.CD,"Commitments, multilateral creditors (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.OFFT.CD,"Commitments, official creditors (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.PRVT.CD,"Commitments, private creditors (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.COM.DPPG.CD,"Commitments, public and publicly guaranteed (COM, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Commitments,Annual,Sum
+DT.DOD.ALLC.ZS,Concessional debt (% of total external debt),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.CUR.OTHC.ZS,"Currency composition of PPG debt, all other currencies (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.DMAK.ZS,"Currency composition of PPG debt, Deutsche mark (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.EURO.ZS,"Currency composition of PPG debt, Euro (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.FFRC.ZS,"Currency composition of PPG debt, French franc (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.JYEN.ZS,"Currency composition of PPG debt, Japanese yen (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.MULC.ZS,"Currency composition of PPG debt, Multiple currencies (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.UKPS.ZS,"Currency composition of PPG debt, Pound sterling (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.SDRW.ZS,"Currency composition of PPG debt, SDR (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.SWFR.ZS,"Currency composition of PPG debt, Swiss franc (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+DT.CUR.USDL.ZS,"Currency composition of PPG debt, U.S. dollars (%)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Currency composition,Annual,Weighted average
+BN.CAB.XOKA.CD,Current account balance (current US$),"International Monetary Fund, Balance of Payments Statistics Yearbook.",Economic Policy & Debt: Balance of payments: Current account: Balances,Annual,Sum
+DT.DSB.DPPG.CD,Debt buyback (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DOD.MDRI.CD,Debt forgiveness grants (current US$),Development Assistance Committee of the Organisation for Economic Co-operation and Development.,Economic Policy & Debt: Official development assistance,Annual,Sum
+DT.DFR.DPPG.CD,Debt forgiveness or reduction (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.TDS.DECB.CD,"Debt service on external debt, central bank (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DEGG.CD,"Debt service on external debt, general government sector (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DLXF.CD,"Debt service on external debt, long-term (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DOPS.CD,"Debt service on external debt, other public sector (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.PRPG.CD,"Debt service on external debt, private guaranteed by public sector (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DPNG.CD,"Debt service on external debt, private nonguaranteed (PNG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DPPG.CD,"Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DEPS.CD,"Debt service on external debt, public sector (PPG) (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.TDS.DECT.CD,"Debt service on external debt, total (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.DSF.DPPG.CD,Debt stock reduction (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DXR.DPPG.CD,Debt stock rescheduled (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DIS.DECB.CD,"Disbursements on external debt, central bank (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DEGG.CD,"Disbursements on external debt, general government sector (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DLXF.CD,"Disbursements on external debt, long-term (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DLTF.CD,"Disbursements on external debt, long-term + IMF (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DOPS.CD,"Disbursements on external debt, other public sector (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.PRPG.CD,"Disbursements on external debt, private guaranteed by public sector (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DPNG.CD,"Disbursements on external debt, private nonguaranteed (PNG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DPPG.CD,"Disbursements on external debt, public and publicly guaranteed (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DIS.DEPS.CD,"Disbursements on external debt, public sector (PPG) (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.NFL.NEBR.CD,"EBRD, private nonguaranteed (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+BX.GSR.TOTL.CD,"Exports of goods, services and primary income (current US$)","International Monetary Fund, Balance of Payments Statistics Yearbook.","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",Annual,Gap-filled total
+DT.DOD.DECT.EX.ZS,"External debt stocks (% of exports of goods, services and primary income)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.DOD.DECT.GN.ZS,External debt stocks (% of GNI),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.DOD.DECB.CD,"External debt stocks, central bank (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.ALLC.CD,"External debt stocks, concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DEGG.CD,"External debt stocks, general government sector (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DLXF.CD,"External debt stocks, long-term (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.PRVS.CD,"External debt stocks, long-term private sector (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.PUBS.CD,"External debt stocks, long-term public sector (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DOPS.CD,"External debt stocks, other public sector (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.PRPG.CD,"External debt stocks, private guaranteed by public sector (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DPNG.CD,"External debt stocks, private nonguaranteed (PNG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DPPG.CD,"External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DEPS.CD,"External debt stocks, public sector (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DSTC.CD,"External debt stocks, short-term (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.DECT.CD,"External debt stocks, total (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.VTOT.CD,"External debt stocks, variable rate (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.DOD.VPPG.CD,"External debt stocks, variable rate public and publicly guaranteed debt (PPG) (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+BX.KLT.DINV.CD.DT,"Foreign direct investment, net inflows in reporting economy (DRS, current US$)","International Monetary Fund, Balance of Payments, supplemented by data from United Nations Conference on Trade and Development and official national sources. Data starting from 2005 are based the sixth edition of the IMF's Balance of Payments Manual (BPM6).",Economic Policy & Debt: Balance of payments: Capital & financial account,Annual,Sum
+DT.AMT.BLAT.GG.CD,"GG, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.GG.CD,"GG, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.GG.CD,"GG, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.GG.CD,"GG, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLAT.GG.CD,"GG, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLAT.GG.CD,"GG, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.GG.CD,"GG, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.GG.CD,"GG, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.GG.CD,"GG, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.GG.CD,"GG, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.GG.CD,"GG, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.GG.CD,"GG, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.GG.CD,"GG, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.GG.CD,"GG, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.GG.CD,"GG, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.GG.CD,"GG, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.GG.CD,"GG, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.GG.CD,"GG, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.GG.CD,"GG, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.GG.CD,"GG, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.GG.CD,"GG, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.GG.CD,"GG, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.GG.CD,"GG, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.GG.CD,"GG, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.GG.CD,"GG, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.GG.CD,"GG, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.GG.CD,"GG, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.GG.CD,"GG, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.GG.CD,"GG, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.GG.CD,"GG, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.GG.CD,"GG, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.GG.CD,"GG, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLAT.GG.CD,"GG, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLAT.GG.CD,"GG, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLAT.GG.CD,"GG, multilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLTC.GG.CD,"GG, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.GG.CD,"GG, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.GG.CD,"GG, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.GG.CD,"GG, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.GG.CD,"GG, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.GG.CD,"GG, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.GG.CD,"GG, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.GG.CD,"GG, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.GG.CD,"GG, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.GG.CD,"GG, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.GG.CD,"GG, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.GG.CD,"GG, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.GG.CD,"GG, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.GG.CD,"GG, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.GG.CD,"GG, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.GG.CD,"GG, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.GG.CD,"GG, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.GG.CD,"GG, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.GG.CD,"GG, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.GG.CD,"GG, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.GG.CD,"GG, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.GG.CD,"GG, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.GG.CD,"GG, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.GG.CD,"GG, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.GG.CD,"GG, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.GG.CD,"GG, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.GG.CD,"GG, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.GG.CD,"GG, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+NY.GNP.MKTP.CD,GNI (current US$),"World Bank national accounts data, and OECD National Accounts data files.",Economic Policy & Debt: National accounts: US$ at current prices: Aggregate indicators,Annual,Gap-filled total
+BX.GRT.EXTA.CD.DT,"Grants, excluding technical cooperation (current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: Balance of payments: Reserves & other items,Annual,Sum
+DT.DIS.IDAG.CD,IDA grants (current US$),"World Bank, International Debt Statistics.",Economic Policy & Debt: Official development assistance,Annual,Sum
+DT.NFL.NIFC.CD,"IFC, private nonguaranteed (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.INT.DIMF.CD,"IMF charges (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.DIS.DIMF.CD,"IMF purchases (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.AMT.DIMF.CD,"IMF repurchases (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.TDS.DIMF.CD,"IMF repurchases and charges (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.DOD.DSDR.CD,"Use of IMF credit, SDR allocations (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+BM.GSR.TOTL.CD,"Imports of goods, services and primary income (current US$)","International Monetary Fund, Balance of Payments Statistics Yearbook.","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",Annual,Gap-filled total
+DT.IXA.DLXF.CD,"Interest arrears, long-term DOD (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.IXA.OFFT.CD,"Interest arrears, official creditors (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.IXA.PRVT.CD,"Interest arrears, private creditors (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.IXF.DPPG.CD,Interest forgiven (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.INT.DECT.EX.ZS,"Interest payments on external debt (% of exports of goods, services and primary income)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.INT.DECT.GN.ZS,Interest payments on external debt (% of GNI),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.INT.DECB.CD,"Interest payments on external debt, central bank (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DEGG.CD,"Interest payments on external debt, general government sector (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DLXF.CD,"Interest payments on external debt, long-term (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DOPS.CD,"Interest payments on external debt, other public sector (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.PRPG.CD,"Interest payments on external debt, private guaranteed by public sector (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DPNG.CD,"Interest payments on external debt, private nonguaranteed (PNG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DPPG.CD,"Interest payments on external debt, public and publicly guaranteed (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DEPS.CD,"Interest payments on external debt, public sector (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DSTC.CD,"Interest payments on external debt, short-term (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.DECT.CD,"Interest payments on external debt, total (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.VTOT.CD,"Interest payments on variable rate external debt, long-term (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.INT.VPPG.CD,"Interest payments on variable rate external debt, public and publicly guaranteed (PPG) (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.IXR.DPPG.CD,Interest rescheduled (capitalized) (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.IXR.OFFT.CD,"Interest rescheduled, official (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.IXR.PRVT.CD,"Interest rescheduled, private (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DOD.MLAT.ZS,Multilateral debt (% of total external debt),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.TDS.MLAT.CD,"Multilateral debt service (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.IXA.DPPG.CD.CG,Net change in interest arrears (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.NFL.BLAT.CD,"Net financial flows, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.MIBR.CD,"Net financial flows, IBRD (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.MIDA.CD,"Net financial flows, IDA (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.IMFC.CD,"Net financial flows, IMF concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.IMFN.CD,"Net financial flows, IMF nonconcessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.MLAT.CD,"Net financial flows, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.MOTH.CD,"Net financial flows, others (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.RDBC.CD,"Net financial flows, RDB concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.RDBN.CD,"Net financial flows, RDB nonconcessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DECB.CD,"Net flows on external debt, central bank (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DEGG.CD,"Net flows on external debt, general government sector (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DLXF.CD,"Net flows on external debt, long-term (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DOPS.CD,"Net flows on external debt, other public sector (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.PRPG.CD,"Net flows on external debt, private guaranteed by public sector (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DPNG.CD,"Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DPPG.CD,"Net flows on external debt, public and publicly guaranteed (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DEPS.CD,"Net flows on external debt, public sector (PPG) (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DSTC.CD,"Net flows on external debt, short-term (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NFL.DECT.CD,"Net flows on external debt, total (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.DECB.CD,"Net transfers on external debt, central bank (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DEGG.CD,"Net transfers on external debt, general government sector (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DLXF.CD,"Net transfers on external debt, long-term (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DOPS.CD,"Net transfers on external debt, other public sector (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.PRPG.CD,"Net transfers on external debt, private guaranteed by public sector (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DPNG.CD,"Net transfers on external debt, private nonguaranteed (PNG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DPPG.CD,"Net transfers on external debt, public and publicly guaranteed (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DEPS.CD,"Net transfers on external debt, public sector (PPG) (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.NTR.DECT.CD,"Net transfers on external debt, total (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.AMT.BLAT.OPS.CD,"OPS, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.OPS.CD,"OPS, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.OPS.CD,"OPS, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.OPS.CD,"OPS, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLAT.OPS.CD,"OPS, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLAT.OPS.CD,"OPS, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.OPS.CD,"OPS, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.OPS.CD,"OPS, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.OPS.CD,"OPS, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.OPS.CD,"OPS, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.OPS.CD,"OPS, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.OPS.CD,"OPS, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.OPS.CD,"OPS, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.OPS.CD,"OPS, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.OPS.CD,"OPS, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.OPS.CD,"OPS, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.OPS.CD,"OPS, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.OPS.CD,"OPS, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.OPS.CD,"OPS, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.OPS.CD,"OPS, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.OPS.CD,"OPS, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.OPS.CD,"OPS, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.OPS.CD,"OPS, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.OPS.CD,"OPS, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.OPS.CD,"OPS, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.OPS.CD,"OPS, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.OPS.CD,"OPS, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.OPS.CD,"OPS, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.OPS.CD,"OPS, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.OPS.CD,"OPS, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.OPS.CD,"OPS, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.OPS.CD,"OPS, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLAT.OPS.CD,"OPS, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLAT.OPS.CD,"OPS, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLAT.OPS.CD,"OPS, multilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLTC.OPS.CD,"OPS, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.OPS.CD,"OPS, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.OPS.CD,"OPS, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.OPS.CD,"OPS, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.OPS.CD,"OPS, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.OPS.CD,"OPS, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.OPS.CD,"OPS, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.OPS.CD,"OPS, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.OPS.CD,"OPS, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.OPS.CD,"OPS, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.OPS.CD,"OPS, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.OPS.CD,"OPS, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.OPS.CD,"OPS, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.OPS.CD,"OPS, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.OPS.CD,"OPS, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.OPS.CD,"OPS, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.OPS.CD,"OPS, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.OPS.CD,"OPS, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.OPS.CD,"OPS, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.OPS.CD,"OPS, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.OPS.CD,"OPS, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.OPS.CD,"OPS, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.OPS.CD,"OPS, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.OPS.CD,"OPS, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.OPS.CD,"OPS, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.OPS.CD,"OPS, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.OPS.CD,"OPS, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.OPS.CD,"OPS, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+BX.TRF.PWKR.CD.DT,"Personal transfers and compensation of employees, received (current US$)",World Bank staff estimates based on IMF balance of payments data. Data starting from 2005 are based the sixth edition of the IMF's Balance of Payments Manual (BPM6).,Economic Policy & Debt: Balance of payments: Current account: Transfers,Annual,Sum
+DT.AMT.PNGB.CD,"PNG, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PNGB.CD,"PNG, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PNGB.CD,"PNG, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PNGB.CD,"PNG, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PNGB.CD,"PNG, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PNGB.CD,"PNG, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PNGB.CD,"PNG, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PNGC.CD,"PNG, commercial banks and other creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PNGC.CD,"PNG, commercial banks and other creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PNGC.CD,"PNG, commercial banks and other creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PNGC.CD,"PNG, commercial banks and other creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PNGC.CD,"PNG, commercial banks and other creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PNGC.CD,"PNG, commercial banks and other creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PNGC.CD,"PNG, commercial banks and other creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+SP.POP.TOTL,"Population, total","(1) United Nations Population Division. World Population Prospects: 2019 Revision. (2) Census reports and other statistical publications from national statistical offices, (3) Eurostat: Demographic Statistics, (4) United Nations Statistical Division. Population and Vital Statistics Reprot (various years), (5) U.S. Census Bureau: International Database, and (6) Secretariat of the Pacific Community: Statistics and Demography Programme.",Health: Population: Structure,Annual,Sum
+BX.PEF.TOTL.CD.DT,"Portfolio investment, equity (DRS, current US$)","International Monetary Fund, Balance of Payments Statistics Yearbook. Data starting from 2005 are based the sixth edition of the IMF's Balance of Payments Manual (BPM6).",Economic Policy & Debt: Balance of payments: Capital & financial account,Annual,Sum
+DT.AMT.BLAT.CD,"PPG, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.CD,"PPG, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.CD,"PPG, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.CD,"PPG, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NTR.BLAT.CD,"PPG, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.CD,"PPG, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.CD,"PPG, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.CD,"PPG, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.CD,"PPG, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.CD,"PPG, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.CD,"PPG, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.CD,"PPG, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.CD,"PPG, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.CD,"PPG, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.CD,"PPG, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.CD,"PPG, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.CD,"PPG, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.CD,"PPG, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.CD,"PPG, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.CD,"PPG, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.CD,"PPG, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.CD,"PPG, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.CD,"PPG, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.CD,"PPG, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.CD,"PPG, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.CD,"PPG, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.CD,"PPG, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MIBR.CD,"PPG, IBRD (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MIBR.CD,"PPG, IBRD (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MIBR.CD,"PPG, IBRD (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MIBR.CD,"PPG, IBRD (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NTR.MIBR.CD,"PPG, IBRD (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MIBR.CD,"PPG, IBRD (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MIDA.CD,"PPG, IDA (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MIDA.CD,"PPG, IDA (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MIDA.CD,"PPG, IDA (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MIDA.CD,"PPG, IDA (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NTR.MIDA.CD,"PPG, IDA (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MIDA.CD,"PPG, IDA (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.CD,"PPG, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.CD,"PPG, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.CD,"PPG, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.CD,"PPG, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NTR.MLAT.CD,"PPG, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.AMT.MLTC.CD,"PPG, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.CD,"PPG, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.CD,"PPG, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.CD,"PPG, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.CD,"PPG, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.CD,"PPG, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.CD,"PPG, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.CD,"PPG, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.CD,"PPG, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.CD,"PPG, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.CD,"PPG, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.CD,"PPG, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.CD,"PPG, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.CD,"PPG, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.CD,"PPG, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.CD,"PPG, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.CD,"PPG, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.CD,"PPG, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.CD,"PPG, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.CD,"PPG, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.CD,"PPG, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.CD,"PPG, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.CD,"PPG, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.CD,"PPG, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.CD,"PPG, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.CD,"PPG, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.CD,"PPG, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.CD,"PPG, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.DOD.PVLX.EX.ZS,"Present value of external debt (% of exports of goods, services and income)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Sum
+DT.DOD.PVLX.GN.ZS,Present value of external debt (% of GNI),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Sum
+DT.DOD.PVLX.CD,Present value of external debt (current US$),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+BX.KLT.DREM.CD.DT,Primary income on FDI (current US$),"International Monetary Fund, Balance of Payments Statistics Yearbook.",Economic Policy & Debt: Balance of payments: Capital & financial account,Annual,Sum
+DT.AXA.DLXF.CD,"Principal arrears, long-term DOD (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AXA.OFFT.CD,"Principal arrears, official creditors (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AXA.PRVT.CD,"Principal arrears, private creditors (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AXF.DPPG.CD,Principal forgiven (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AMT.DECB.CD,"Principal repayments on external debt, central bank (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DEGG.CD,"Principal repayments on external debt, general government sector (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DLXF.CD,"Principal repayments on external debt, long-term (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DLTF.CD,"Principal repayments on external debt, long-term + IMF (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DOPS.CD,"Principal repayments on external debt, other public sector (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.PRPG.CD,"Principal repayments on external debt, private guaranteed by public sector (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DPNG.CD,"Principal repayments on external debt, private nonguaranteed (PNG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DPPG.CD,"Principal repayments on external debt, public and publicly guaranteed (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AMT.DEPS.CD,"Principal repayments on external debt, public sector (PPG) (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.AXR.DPPG.CD,Principal rescheduled (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AXR.OFFT.CD,"Principal rescheduled, official (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AXR.PRVT.CD,"Principal rescheduled, private (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.AMT.BLAT.PRVG.CD,"PRVG, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.PRVG.CD,"PRVG, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.PRVG.CD,"PRVG, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.PRVG.CD,"PRVG, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLAT.PRVG.CD,"PRVG, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLAT.PRVG.CD,"PRVG, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.PRVG.CD,"PRVG, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.PRVG.CD,"PRVG, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.PRVG.CD,"PRVG, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.PRVG.CD,"PRVG, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.PRVG.CD,"PRVG, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.PRVG.CD,"PRVG, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.PRVG.CD,"PRVG, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.PRVG.CD,"PRVG, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.PRVG.CD,"PRVG, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.PRVG.CD,"PRVG, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.PRVG.CD,"PRVG, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.PRVG.CD,"PRVG, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.PRVG.CD,"PRVG, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.PRVG.CD,"PRVG, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.PRVG.CD,"PRVG, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.PRVG.CD,"PRVG, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.PRVG.CD,"PRVG, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.PRVG.CD,"PRVG, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.PRVG.CD,"PRVG, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.PRVG.CD,"PRVG, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.PRVG.CD,"PRVG, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.PRVG.CD,"PRVG, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.PRVG.CD,"PRVG, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.PRVG.CD,"PRVG, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.PRVG.CD,"PRVG, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.PRVG.CD,"PRVG, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLAT.PRVG.CD,"PRVG, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLAT.PRVG.CD,"PRVG, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLAT.PRVG.CD,"PRVG, multilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLTC.PRVG.CD,"PRVG, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.PRVG.CD,"PRVG, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.PRVG.CD,"PRVG, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.PRVG.CD,"PRVG, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.PRVG.CD,"PRVG, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.PRVG.CD,"PRVG, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.PRVG.CD,"PRVG, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.PRVG.CD,"PRVG, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.PRVG.CD,"PRVG, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.PRVG.CD,"PRVG, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.PRVG.CD,"PRVG, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.PRVG.CD,"PRVG, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.PRVG.CD,"PRVG, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.PRVG.CD,"PRVG, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.PRVG.CD,"PRVG, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.PRVG.CD,"PRVG, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.PRVG.CD,"PRVG, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.PRVG.CD,"PRVG, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.PRVG.CD,"PRVG, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.PRVG.CD,"PRVG, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.PRVG.CD,"PRVG, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.PRVG.CD,"PRVG, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.PRVG.CD,"PRVG, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.PRVG.CD,"PRVG, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.PRVG.CD,"PRVG, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.PRVG.CD,"PRVG, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.PRVG.CD,"PRVG, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.PRVG.CD,"PRVG, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLAT.PS.CD,"PS, bilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLAT.PS.CD,"PS, bilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLAT.PS.CD,"PS, bilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLAT.PS.CD,"PS, bilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLAT.PS.CD,"PS, bilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLAT.PS.CD,"PS, bilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLAT.PS.CD,"PS, bilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.BLTC.PS.CD,"PS, bilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.BLTC.PS.CD,"PS, bilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.BLTC.PS.CD,"PS, bilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.BLTC.PS.CD,"PS, bilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.BLTC.PS.CD,"PS, bilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.BLTC.PS.CD,"PS, bilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.BLTC.PS.CD,"PS, bilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PBND.PS.CD,"PS, bonds (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PBND.PS.CD,"PS, bonds (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PBND.PS.CD,"PS, bonds (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PBND.PS.CD,"PS, bonds (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PBND.PS.CD,"PS, bonds (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PBND.PS.CD,"PS, bonds (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PBND.PS.CD,"PS, bonds (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PCBK.PS.CD,"PS, commercial banks (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PCBK.PS.CD,"PS, commercial banks (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PCBK.PS.CD,"PS, commercial banks (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PCBK.PS.CD,"PS, commercial banks (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PCBK.PS.CD,"PS, commercial banks (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PCBK.PS.CD,"PS, commercial banks (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PCBK.PS.CD,"PS, commercial banks (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLAT.PS.CD,"PS, multilateral (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLAT.PS.CD,"PS, multilateral (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLAT.PS.CD,"PS, multilateral (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLAT.PS.CD,"PS, multilateral (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLAT.PS.CD,"PS, multilateral (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLAT.PS.CD,"PS, multilateral (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLAT.PS.CD,"PS, multilateral (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.MLTC.PS.CD,"PS, multilateral concessional (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.MLTC.PS.CD,"PS, multilateral concessional (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.MLTC.PS.CD,"PS, multilateral concessional (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.MLTC.PS.CD,"PS, multilateral concessional (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.MLTC.PS.CD,"PS, multilateral concessional (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.MLTC.PS.CD,"PS, multilateral concessional (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.MLTC.PS.CD,"PS, multilateral concessional (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.OFFT.PS.CD,"PS, official creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.OFFT.PS.CD,"PS, official creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.OFFT.PS.CD,"PS, official creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.OFFT.PS.CD,"PS, official creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.OFFT.PS.CD,"PS, official creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.OFFT.PS.CD,"PS, official creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.OFFT.PS.CD,"PS, official creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PROP.PS.CD,"PS, other private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PROP.PS.CD,"PS, other private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PROP.PS.CD,"PS, other private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PROP.PS.CD,"PS, other private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PROP.PS.CD,"PS, other private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PROP.PS.CD,"PS, other private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PROP.PS.CD,"PS, other private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.AMT.PRVT.PS.CD,"PS, private creditors (AMT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Amortization,Annual,Sum
+DT.DIS.PRVT.PS.CD,"PS, private creditors (DIS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Disbursements,Annual,Sum
+DT.DOD.PRVT.PS.CD,"PS, private creditors (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
+DT.INT.PRVT.PS.CD,"PS, private creditors (INT, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Interest,Annual,Sum
+DT.NFL.PRVT.PS.CD,"PS, private creditors (NFL, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net flows,Annual,Sum
+DT.NTR.PRVT.PS.CD,"PS, private creditors (NTR, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Net transfers,Annual,Sum
+DT.TDS.PRVT.PS.CD,"PS, private creditors (TDS, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt service,Annual,Sum
+DT.DOD.RSDL.CD,"Residual, debt stock-flow reconciliation (current US$)","World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DOD.DSTC.ZS,Short-term debt (% of total external debt),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+BX.GRT.TECH.CD.DT,Technical cooperation grants (current US$),"World Bank, International Debt Statistics.",Economic Policy & Debt: Balance of payments: Reserves & other items,Annual,Sum
+DT.TXR.DPPG.CD,Total amount of debt rescheduled (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.DOD.DECT.CD.CG,Total change in external debt stocks (current US$),"World Bank, International Debt Statistics.","Economic Policy & Debt: External debt: Arrears, reschedulings, etc.",Annual,Sum
+DT.TDS.DECT.EX.ZS,"Total debt service (% of exports of goods, services and primary income)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt ratios & other items,Annual,Weighted average
+DT.DOD.DECT.PC.CD,Total external debt per capita (current US$),"World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Weighted average
+FI.RES.TOTL.DT.ZS,Total reserves (% of total external debt),"World Bank, International Debt Statistics.",Economic Policy & Debt: Balance of payments: Reserves & other items,Annual,Weighted average
+FI.RES.TOTL.CD,"Total reserves (includes gold, current US$)","International Monetary Fund, International Financial Statistics.",Economic Policy & Debt: Balance of payments: Reserves & other items,Annual,Sum
+FI.RES.TOTL.MO,Total reserves in months of imports,"International Monetary Fund, International Financial Statistics.",Economic Policy & Debt: Balance of payments: Reserves & other items,Annual,Weighted average
+DT.UND.OFFT.CD,"Undisbursed external debt, official creditors (UND, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Undisbursed debt,Annual,Sum
+DT.UND.PRVT.CD,"Undisbursed external debt, private creditors (UND, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Undisbursed debt,Annual,Sum
+DT.UND.DPPG.CD,"Undisbursed external debt, total (UND, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Undisbursed debt,Annual,Sum
+DT.DOD.DIMF.CD,"Use of IMF credit (DOD, current US$)","World Bank, International Debt Statistics.",Economic Policy & Debt: External debt: Debt outstanding,Annual,Sum
